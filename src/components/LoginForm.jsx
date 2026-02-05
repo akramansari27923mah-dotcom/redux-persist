@@ -79,7 +79,10 @@ const LoginForm = () => {
                 disabled={!formValue.password || !formValue.username}
                 className='bg-indigo-500 mt-2 disabled:opacity-80 opacity-100 disabled:cursor-not-allowed cursor-pointer text-white px-4 py-2 rounded-sm'>Login</button>
             </form>
+
+            <button className="absolute top-5 right-5 px-4 py-2 rounded-sm bg-white text-black">dark mide </button>
         </div>
+
     )
 }
 
